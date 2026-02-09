@@ -1,0 +1,25 @@
+{
+  "category": "World News",
+  "date": "2026-02-05",
+  "news_count": 3,
+  "articles": [
+    {
+      "id": "W001",
+      "title": "Donald Tramp va Si Szinpin o'rtasida telefon muloqoti bo'lib o'tdi",
+      "summary": "Prezident Tramp Xitoy yetakchisi bilan Eron yadroviy dasturi, savdo aloqalari va Tayvan atrofidagi keskinlikni muhokama qildi.",
+      "region": "Global / USA / China"
+    },
+    {
+      "id": "W002",
+      "title": "Abu-Dabida Ukraina bo'yicha uch tomonlama muzokaralar boshlandi",
+      "summary": "Ukraina, Rossiya va AQSh vakillari o'rtasida harbiy harakatlarni to'xtatish va gumanitar yordam masalalari bo'yicha yangi muloqot raundi o'tkazilmoqda.",
+      "region": "Middle East / Europe"
+    },
+    {
+      "id": "W003",
+      "title": "Hindiston va AQSh o'rtasidagi yirik savdo bitimi",
+      "summary": "AQSh Hindiston tovarlari uchun bojxona to'lovlarini pasaytirdi, bu esa global iqtisodiy barqarorlik uchun muhim qadam sifatida baholanmoqda.",
+      "region": "Asia / USA"
+    }
+  ]
+}

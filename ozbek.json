@@ -1,0 +1,25 @@
+{
+  "category": "Uzbekistan News",
+  "date": "2026-02-05",
+  "news_count": 3,
+  "articles": [
+    {
+      "id": "UZ001",
+      "title": "Prezident Shavkat Mirziyoyev davlat tashrifi bilan Pokistonda",
+      "summary": "5-6 fevral kunlari bo'lib o'tadigan tashrif doirasida ikki davlat o'rtasida ustuvor sohalar bo'yicha yirik kelishuvlar to'plami imzolanishi kutilmoqda.",
+      "topic": "Siyosat"
+    },
+    {
+      "id": "UZ002",
+      "title": "Oziq-ovqat mahsulotlari xavfsizligi to'g'risidagi yangi qonun ko'rib chiqildi",
+      "summary": "Senat yalpi majlisida oziq-ovqat xavfsizligini xalqaro standartlarga (Alimentarius kodeksi) moslashtirish va tadbirkorlar mas'uliyatini oshirish masalasi muhokama qilindi.",
+      "topic": "Jamiyat / Qonunchilik"
+    },
+    {
+      "id": "UZ003",
+      "title": "Respublika bo'ylab ob-havo keskin o'zgarishi kutilmoqda",
+      "summary": "6-fevraldan boshlab Qozog'iston hududidan sovuq havo oqimi kirib kelishi natijasida yomg'ir qorga aylanishi va harorat pasayishi prognoz qilinmoqda.",
+      "topic": "Ekologiya"
+    }
+  ]
+}
